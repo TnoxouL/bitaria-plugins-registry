@@ -1,0 +1,24 @@
+{
+  "id": "store.midnight-amber",
+  "name": "午夜琥珀黑胶",
+  "version": "1.0.0",
+  "apiVersion": "1",
+  "kind": "theme",
+  "author": "BitAria Team",
+  "description": "灵感源自 BetterNCM RefinedNowPlaying：深暖胡桃黑胶底色搭配柔光琥珀金焦点，适合夜间沉浸聆听。",
+  "colorScheme": "dark",
+  "tags": ["暗色", "黑胶", "暖金"],
+  "repo": "https://github.com/TnoxouL/bitaria-plugins-registry",
+  "tokens": {
+    "bgBase": "#0c0a09",
+    "bgElevated": "#171412",
+    "bgGlass": "rgba(23, 20, 18, 0.84)",
+    "borderSubtle": "rgba(251, 191, 36, 0.14)",
+    "textPrimary": "#fafaf9",
+    "textSecondary": "#a8a29e",
+    "textMuted": "#78716c",
+    "accent": "#f59e0b",
+    "accentContrast": "#0c0a09",
+    "radiusCard": "20px"
+  }
+}

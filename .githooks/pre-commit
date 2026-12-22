@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+EXPECTED_IDENT="TnoxouL <360702186+TnoxouL@users.noreply.github.com>"
+
+author_raw="$(git var GIT_AUTHOR_IDENT)"
+committer_raw="$(git var GIT_COMMITTER_IDENT)"
+
+author_ident="$(printf '%s\n' "$author_raw" | sed -E 's/ [0-9]+ [-+][0-9]{4}$//')"
+committer_ident="$(printf '%s\n' "$committer_raw" | sed -E 's/ [0-9]+ [-+][0-9]{4}$//')"
+
+if [[ "$author_ident" != "$EXPECTED_IDENT" ]]; then
+  printf 'ERROR: Git author identity mismatch in bitaria.\n' >&2
+  printf '  Expected: %s\n  Actual:   %s\n' "$EXPECTED_IDENT" "$author_ident" >&2
+  printf '  Run ./scripts/setup-hooks.sh to restore repository identity.\n' >&2
+  exit 1
+fi
+
+if [[ "$committer_ident" != "$EXPECTED_IDENT" ]]; then
+  printf 'ERROR: Git committer identity mismatch in bitaria.\n' >&2
+  printf '  Expected: %s\n  Actual:   %s\n' "$EXPECTED_IDENT" "$committer_ident" >&2
+  printf '  Run ./scripts/setup-hooks.sh to restore repository identity.\n' >&2
+  exit 1
+fi
+
+forbidden_pat="$(printf '\x61\x6b\x69\x72\x61|\x68\x69\x66\x6c\x6f\x6f\x6d')"
+if git diff --cached -U0 | grep -E '^\+[^+]' | grep -E -i -q "$forbidden_pat"; then
+  printf 'ERROR: Staged changes contain forbidden cross-identity or outer-workspace tokens.\n' >&2
+  exit 1
+fi

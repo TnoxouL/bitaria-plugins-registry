@@ -19,5 +19,5 @@
     "macos-arm64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-provider-netease-0.6.2-macos-arm64.zip",
     "macos-x64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-provider-netease-0.6.2-macos-x86_64.zip"
   },
-  "cover": "https://raw.githubusercontent.com/TnoxouL/bitaria-official-plugins/main/covers/official.provider-netease.svg"
+  "cover": "https://raw.githubusercontent.com/TnoxouL/bitaria-official-plugins/main/covers/official.provider-netease.webp"
 }

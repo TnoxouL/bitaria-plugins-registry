@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T18:04:38.075Z",
+  "generatedAt": "2026-12-25T18:21:20.984Z",
   "count": 6,
   "plugins": [
     {
@@ -39,8 +39,7 @@
         "底栏播放条"
       ],
       "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
-      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/official.layout-classic-sidebar-v0.7.0/bitaria-skin-official.layout-classic-sidebar-0.7.0.zip",
-      "cover": "https://raw.githubusercontent.com/TnoxouL/bitaria-official-plugins/main/covers/official.layout-classic-sidebar.svg"
+      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/official.layout-classic-sidebar-v0.7.0/bitaria-skin-official.layout-classic-sidebar-0.7.0.zip"
     },
     {
       "id": "official.material-you-nowplaying",
@@ -59,8 +58,7 @@
         "莫奈取色"
       ],
       "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
-      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-skin-official.material-you-nowplaying-0.6.2.zip",
-      "cover": "https://raw.githubusercontent.com/TnoxouL/bitaria-official-plugins/main/covers/official.material-you-nowplaying.svg"
+      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-skin-official.material-you-nowplaying-0.6.2.zip"
     },
     {
       "id": "official.playback-enhancer",
@@ -76,8 +74,7 @@
         "效率"
       ],
       "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
-      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-feature-official.playback-enhancer-0.6.2.zip",
-      "cover": "https://raw.githubusercontent.com/TnoxouL/bitaria-official-plugins/main/covers/official.playback-enhancer.svg"
+      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-feature-official.playback-enhancer-0.6.2.zip"
     },
     {
       "id": "official.provider-netease",
@@ -100,7 +97,7 @@
         "macos-arm64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-provider-netease-0.6.2-macos-arm64.zip",
         "macos-x64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-provider-netease-0.6.2-macos-x86_64.zip"
       },
-      "cover": "https://raw.githubusercontent.com/TnoxouL/bitaria-official-plugins/main/covers/official.provider-netease.svg"
+      "cover": "https://raw.githubusercontent.com/TnoxouL/bitaria-official-plugins/main/covers/official.provider-netease.webp"
     },
     {
       "id": "official.provider-qqmusic",
@@ -118,7 +115,7 @@
       ],
       "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
       "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-provider-qqmusic-0.6.2.zip",
-      "cover": "https://raw.githubusercontent.com/TnoxouL/bitaria-official-plugins/main/covers/official.provider-qqmusic.svg"
+      "cover": "https://raw.githubusercontent.com/TnoxouL/bitaria-official-plugins/main/covers/official.provider-qqmusic.webp"
     }
   ]
 }

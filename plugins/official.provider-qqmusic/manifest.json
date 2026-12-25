@@ -1,7 +1,7 @@
 {
   "id": "official.provider-qqmusic",
   "name": "QQ 音乐",
-  "version": "0.6.4",
+  "version": "0.6.2",
   "apiVersion": "1",
   "kind": "provider",
   "providerId": "qqmusic",
@@ -9,5 +9,5 @@
   "description": "提供 QQ 音乐扫码登录、多档无损与母带解析、个人歌单同步与跨平台聚合搜索。",
   "tags": ["L3 音源", "无损", "聚合"],
   "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
-  "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.4/bitaria-provider-qqmusic-0.6.4.zip"
+  "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-provider-qqmusic-0.6.2.zip"
 }

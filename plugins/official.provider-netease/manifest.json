@@ -7,12 +7,17 @@
   "providerId": "netease",
   "author": "BitAria Official",
   "description": "提供网易云音乐扫码登录、无损与 Hi-Res 音质解析、歌单、逐字歌词、云盘与每日云贝/黑胶签到。",
-  "tags": ["L3 音源", "无损", "Hi-Res"],
+  "tags": [
+    "L3 音源",
+    "无损",
+    "Hi-Res"
+  ],
   "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
   "downloads": {
     "windows-x64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-provider-netease-0.6.2-windows-x64.zip",
     "linux-x64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-provider-netease-0.6.2-linux-x64.zip",
     "macos-arm64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-provider-netease-0.6.2-macos-arm64.zip",
     "macos-x64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-provider-netease-0.6.2-macos-x86_64.zip"
-  }
+  },
+  "cover": "https://raw.githubusercontent.com/TnoxouL/bitaria-official-plugins/main/covers/official.provider-netease.svg"
 }

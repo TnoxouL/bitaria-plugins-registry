@@ -6,7 +6,12 @@
   "kind": "feature",
   "author": "BitAria Official",
   "description": "提供定时睡眠关闭、启动自动续播等实用播放自动化能力。",
-  "tags": ["L2 功能", "睡眠定时", "效率"],
+  "tags": [
+    "L2 功能",
+    "睡眠定时",
+    "效率"
+  ],
   "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
-  "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-feature-official.playback-enhancer-0.6.2.zip"
+  "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-feature-official.playback-enhancer-0.6.2.zip",
+  "cover": "https://raw.githubusercontent.com/TnoxouL/bitaria-official-plugins/main/covers/official.playback-enhancer.svg"
 }

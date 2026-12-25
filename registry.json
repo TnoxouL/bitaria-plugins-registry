@@ -1,8 +1,75 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T17:41:43.158Z",
-  "count": 3,
+  "generatedAt": "2026-12-25T03:15:00Z",
+  "count": 8,
   "plugins": [
+    {
+      "id": "official.provider-netease",
+      "name": "网易云音乐音源引擎",
+      "version": "0.6.1",
+      "apiVersion": "1",
+      "kind": "provider",
+      "providerId": "netease",
+      "author": "BitAria Official",
+      "description": "官方外置网易云音乐引擎：扫码登录、无损/Hi-Res 音质解析、逐字歌词、云盘与黑胶 VIP 乐签。",
+      "downloads": {
+        "windows-x64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.1/bitaria-provider-netease-0.6.1-windows-x64.zip",
+        "linux-x64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.1/bitaria-provider-netease-0.6.1-linux-x64.zip",
+        "macos-arm64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.1/bitaria-provider-netease-0.6.1-macos-arm64.zip",
+        "macos-x86_64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.1/bitaria-provider-netease-0.6.1-macos-x86_64.zip"
+      },
+      "tokens": { "bgBase": "#450a0a", "bgElevated": "#b91c1c", "accent": "#f87171" }
+    },
+    {
+      "id": "official.provider-qqmusic",
+      "name": "QQ 音乐音源脚本",
+      "version": "0.6.1",
+      "apiVersion": "1",
+      "kind": "provider",
+      "providerId": "qqmusic",
+      "author": "BitAria Official",
+      "description": "官方外置 QQ 音乐 JS 沙箱脚本：手机 QQ 扫码登录、多源搜索聚合、无损直链解析与同步歌词。",
+      "downloads": {
+        "noarch": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.1/bitaria-provider-qqmusic-0.6.1.zip"
+      },
+      "tokens": { "bgBase": "#052e16", "bgElevated": "#15803d", "accent": "#4ade80" }
+    },
+    {
+      "id": "official.abyss-aurora",
+      "name": "深海极光",
+      "version": "1.0.0",
+      "apiVersion": "1",
+      "kind": "theme",
+      "author": "BitAria Official",
+      "description": "深海墨绿底色配翡翠青高光，明暗双态护眼聆听。",
+      "colorScheme": "dark",
+      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.1/bitaria-skin-official.abyss-aurora-0.6.1.zip",
+      "tokens": { "bgBase": "#060e0c", "bgElevated": "#0c1714", "accent": "#2dd4bf" }
+    },
+    {
+      "id": "official.kyoto-crimson",
+      "name": "京都绯红",
+      "version": "1.0.0",
+      "apiVersion": "1",
+      "kind": "theme",
+      "author": "BitAria Official",
+      "description": "炭墨暖灰融合克制绯红强调色，支持明暗双态切换。",
+      "colorScheme": "dark",
+      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.1/bitaria-skin-official.kyoto-crimson-0.6.1.zip",
+      "tokens": { "bgBase": "#0d090a", "bgElevated": "#161012", "accent": "#f43f5e" }
+    },
+    {
+      "id": "official.editorial-cream",
+      "name": "胶片米白",
+      "version": "1.0.0",
+      "apiVersion": "1",
+      "kind": "theme",
+      "author": "BitAria Official",
+      "description": "温润米白画册质感与暖棕强调色，夜间自动切换暖褐纸墨。",
+      "colorScheme": "light",
+      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.1/bitaria-skin-official.editorial-cream-0.6.1.zip",
+      "tokens": { "bgBase": "#f7f3eb", "bgElevated": "#fffdf8", "accent": "#b45309" }
+    },
     {
       "id": "store.cyber-sakura",
       "name": "霓虹樱花夜景",
@@ -12,12 +79,6 @@
       "author": "BitAria Team",
       "description": "受 MoTheme 启发的紫黑夜空底色配柔光樱花粉强调色，适配 ACG、电子与日系流行视觉氛围。",
       "colorScheme": "dark",
-      "tags": [
-        "暗色",
-        "二次元",
-        "樱粉"
-      ],
-      "repo": "https://github.com/TnoxouL/bitaria-plugins-registry",
       "tokens": {
         "bgBase": "#0d0914",
         "bgElevated": "#171124",
@@ -38,14 +99,8 @@
       "apiVersion": "1",
       "kind": "theme",
       "author": "BitAria Team",
-      "description": "灵感源自 BetterNCM RefinedNowPlaying：深暖胡桃黑胶底色搭配柔光琥珀金焦点，适合夜间沉浸聆听。",
+      "description": "深暖胡桃黑胶底色搭配柔光琥珀金焦点，适合夜间沉浸聆听。",
       "colorScheme": "dark",
-      "tags": [
-        "暗色",
-        "黑胶",
-        "暖金"
-      ],
-      "repo": "https://github.com/TnoxouL/bitaria-plugins-registry",
       "tokens": {
         "bgBase": "#0c0a09",
         "bgElevated": "#171412",
@@ -68,12 +123,6 @@
       "author": "BitAria Team",
       "description": "清爽低饱和冰川灰白日间主题，搭配北欧湖蓝强调色，长时间阅读歌词与歌单轻松护眼。",
       "colorScheme": "light",
-      "tags": [
-        "亮色",
-        "护眼",
-        "极简"
-      ],
-      "repo": "https://github.com/TnoxouL/bitaria-plugins-registry",
       "tokens": {
         "bgBase": "#f1f5f9",
         "bgElevated": "#ffffff",

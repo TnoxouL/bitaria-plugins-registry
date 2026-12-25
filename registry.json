@@ -1,8 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T07:59:21.814Z",
-  "count": 5,
+  "generatedAt": "2026-12-25T16:53:57.368Z",
+  "count": 6,
   "plugins": [
+    {
+      "id": "community.fanxuner-dancer",
+      "name": "梵醺儿沉浸律动",
+      "version": "1.0.0",
+      "apiVersion": "1",
+      "kind": "feature",
+      "author": "Akira-TL",
+      "description": "沉浸式播放页节拍律动挂件，基于低频鼓点锁相与中频人声口型联动自动切换动作与大小。",
+      "tags": [
+        "L2 功能",
+        "沉浸式",
+        "律动挂件",
+        "梵醺儿"
+      ],
+      "repo": "https://github.com/Akira-TL/bitaria-plugin-fanxuner",
+      "downloadUrl": "https://github.com/Akira-TL/bitaria-plugin-fanxuner/releases/download/v1.0.0/bitaria-feature-community.fanxuner-dancer-1.0.0.zip"
+    },
     {
       "id": "official.layout-classic-sidebar",
       "name": "经典三段式布局（官方布局插件）",

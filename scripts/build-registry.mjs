@@ -53,8 +53,9 @@ for (const dir of dirs) {
   if (manifest.apiVersion !== "1") {
     fail(`${manifest.id}: unsupported apiVersion "${String(manifest.apiVersion)}"`);
   }
-  if (manifest.kind !== "theme" && manifest.kind !== "slot") {
-    fail(`${manifest.id}: kind must be "theme" or "slot"`);
+  const allowedKinds = new Set(["theme", "slot", "feature", "provider"]);
+  if (!allowedKinds.has(manifest.kind)) {
+    fail(`${manifest.id}: kind must be one of theme, slot, feature, provider`);
   }
   if (typeof manifest.name !== "string" || manifest.name.trim() === "") {
     fail(`${manifest.id}: name is required`);

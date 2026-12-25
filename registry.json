@@ -1,91 +1,62 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T03:13:29.987Z",
+  "generatedAt": "2026-12-25T06:23:19.424Z",
   "count": 3,
   "plugins": [
     {
-      "id": "store.cyber-sakura",
-      "name": "霓虹樱花夜景",
-      "version": "1.0.0",
+      "id": "official.playback-enhancer",
+      "name": "听歌效率助手",
+      "version": "0.6.3",
       "apiVersion": "1",
-      "kind": "theme",
-      "author": "BitAria Team",
-      "description": "受 MoTheme 启发的紫黑夜空底色配柔光樱花粉强调色，适配 ACG、电子与日系流行视觉氛围。",
-      "colorScheme": "dark",
+      "kind": "feature",
+      "author": "BitAria Official",
+      "description": "提供定时睡眠关闭、启动自动续播等实用播放自动化能力。",
       "tags": [
-        "暗色",
-        "二次元",
-        "樱粉"
+        "L2 功能",
+        "睡眠定时",
+        "效率"
       ],
-      "repo": "https://github.com/TnoxouL/bitaria-plugins-registry",
-      "tokens": {
-        "bgBase": "#0d0914",
-        "bgElevated": "#171124",
-        "bgGlass": "rgba(23, 17, 36, 0.85)",
-        "borderSubtle": "rgba(244, 114, 182, 0.16)",
-        "textPrimary": "#fdf2f8",
-        "textSecondary": "#c4b5fd",
-        "textMuted": "#8b7aa8",
-        "accent": "#f472b6",
-        "accentContrast": "#0d0914",
-        "radiusCard": "20px"
+      "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
+      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.3/bitaria-feature-official.playback-enhancer-0.6.3.zip"
+    },
+    {
+      "id": "official.provider-netease",
+      "name": "网易云音乐",
+      "version": "0.6.3",
+      "apiVersion": "1",
+      "kind": "provider",
+      "providerId": "netease",
+      "author": "BitAria Official",
+      "description": "提供网易云音乐扫码登录、无损与 Hi-Res 音质解析、歌单、逐字歌词、云盘与每日云贝/黑胶签到。",
+      "tags": [
+        "L3 音源",
+        "无损",
+        "Hi-Res"
+      ],
+      "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
+      "downloads": {
+        "windows-x64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.3/bitaria-provider-netease-0.6.3-windows-x64.zip",
+        "linux-x64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.3/bitaria-provider-netease-0.6.3-linux-x64.zip",
+        "macos-arm64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.3/bitaria-provider-netease-0.6.3-macos-arm64.zip",
+        "macos-x64": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.3/bitaria-provider-netease-0.6.3-macos-x86_64.zip"
       }
     },
     {
-      "id": "store.midnight-amber",
-      "name": "午夜琥珀黑胶",
-      "version": "1.0.0",
+      "id": "official.provider-qqmusic",
+      "name": "QQ 音乐",
+      "version": "0.6.3",
       "apiVersion": "1",
-      "kind": "theme",
-      "author": "BitAria Team",
-      "description": "灵感源自 BetterNCM RefinedNowPlaying：深暖胡桃黑胶底色搭配柔光琥珀金焦点，适合夜间沉浸聆听。",
-      "colorScheme": "dark",
+      "kind": "provider",
+      "providerId": "qqmusic",
+      "author": "BitAria Official",
+      "description": "提供 QQ 音乐扫码登录、多档无损与母带解析、个人歌单同步与跨平台聚合搜索。",
       "tags": [
-        "暗色",
-        "黑胶",
-        "暖金"
+        "L3 音源",
+        "无损",
+        "聚合"
       ],
-      "repo": "https://github.com/TnoxouL/bitaria-plugins-registry",
-      "tokens": {
-        "bgBase": "#0c0a09",
-        "bgElevated": "#171412",
-        "bgGlass": "rgba(23, 20, 18, 0.84)",
-        "borderSubtle": "rgba(251, 191, 36, 0.14)",
-        "textPrimary": "#fafaf9",
-        "textSecondary": "#a8a29e",
-        "textMuted": "#78716c",
-        "accent": "#f59e0b",
-        "accentContrast": "#0c0a09",
-        "radiusCard": "20px"
-      }
-    },
-    {
-      "id": "store.nordic-frost",
-      "name": "北欧极光霜白",
-      "version": "1.0.0",
-      "apiVersion": "1",
-      "kind": "theme",
-      "author": "BitAria Team",
-      "description": "清爽低饱和冰川灰白日间主题，搭配北欧湖蓝强调色，长时间阅读歌词与歌单轻松护眼。",
-      "colorScheme": "light",
-      "tags": [
-        "亮色",
-        "护眼",
-        "极简"
-      ],
-      "repo": "https://github.com/TnoxouL/bitaria-plugins-registry",
-      "tokens": {
-        "bgBase": "#f1f5f9",
-        "bgElevated": "#ffffff",
-        "bgGlass": "rgba(255, 255, 255, 0.86)",
-        "borderSubtle": "rgba(15, 23, 42, 0.08)",
-        "textPrimary": "#0f172a",
-        "textSecondary": "#475569",
-        "textMuted": "#94a3b8",
-        "accent": "#0284c7",
-        "accentContrast": "#ffffff",
-        "radiusCard": "18px"
-      }
+      "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
+      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.3/bitaria-provider-qqmusic-0.6.3.zip"
     }
   ]
 }

@@ -30,3 +30,6 @@ jobs:
             git commit -m "CHORE: (registry) regenerate registry.json"
             git push
           fi
+      - name: Purge jsDelivr CDN cache
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: curl -fsSL "https://purge.jsdelivr.net/gh/TnoxouL/bitaria-plugins-registry@main/registry.json" || true

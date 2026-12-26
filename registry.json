@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T07:04:56.264Z",
+  "generatedAt": "2026-12-26T07:11:50.254Z",
   "count": 6,
   "plugins": [
     {
@@ -24,7 +24,7 @@
     {
       "id": "official.layout-classic-sidebar",
       "name": "经典三段式布局（官方布局插件）",
-      "version": "0.7.0",
+      "version": "1.0.0",
       "apiVersion": "1",
       "kind": "slot",
       "slots": [
@@ -39,12 +39,12 @@
         "底栏播放条"
       ],
       "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
-      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/official.layout-classic-sidebar-v0.7.0/bitaria-skin-official.layout-classic-sidebar-0.7.0.zip"
+      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/official.layout-classic-sidebar-v1.0.0/bitaria-skin-official.layout-classic-sidebar-1.0.0.zip"
     },
     {
       "id": "official.material-you-nowplaying",
       "name": "Material You 莫奈全面美化（官方旗舰插件）",
-      "version": "0.6.2",
+      "version": "1.0.0",
       "apiVersion": "1",
       "kind": "slot",
       "slots": [
@@ -58,12 +58,12 @@
         "莫奈取色"
       ],
       "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
-      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-skin-official.material-you-nowplaying-0.6.2.zip"
+      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/official.material-you-nowplaying-v1.0.0/bitaria-skin-official.material-you-nowplaying-1.0.0.zip"
     },
     {
       "id": "official.playback-enhancer",
       "name": "听歌效率助手",
-      "version": "0.6.2",
+      "version": "1.0.0",
       "apiVersion": "1",
       "kind": "feature",
       "author": "BitAria Official",
@@ -74,7 +74,7 @@
         "效率"
       ],
       "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
-      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-feature-official.playback-enhancer-0.6.2.zip"
+      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/official.playback-enhancer-v1.0.0/bitaria-feature-official.playback-enhancer-1.0.0.zip"
     },
     {
       "id": "official.provider-netease",
@@ -102,7 +102,7 @@
     {
       "id": "official.provider-qqmusic",
       "name": "QQ 音乐",
-      "version": "0.6.2",
+      "version": "1.0.0",
       "apiVersion": "1",
       "kind": "provider",
       "providerId": "qqmusic",
@@ -114,7 +114,7 @@
         "聚合"
       ],
       "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
-      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-provider-qqmusic-0.6.2.zip",
+      "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/official.provider-qqmusic-v1.0.0/bitaria-provider-qqmusic-1.0.0.zip",
       "cover": "https://raw.githubusercontent.com/TnoxouL/bitaria-official-plugins/main/covers/official.provider-qqmusic.webp"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "official.material-you-nowplaying",
   "name": "Material You 莫奈全面美化（官方旗舰插件）",
-  "version": "0.6.2",
+  "version": "1.0.0",
   "apiVersion": "1",
   "kind": "slot",
   "slots": [
@@ -15,5 +15,5 @@
     "莫奈取色"
   ],
   "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
-  "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-skin-official.material-you-nowplaying-0.6.2.zip"
+  "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/official.material-you-nowplaying-v1.0.0/bitaria-skin-official.material-you-nowplaying-1.0.0.zip"
 }

@@ -1,7 +1,7 @@
 {
   "id": "official.playback-enhancer",
   "name": "听歌效率助手",
-  "version": "0.6.2",
+  "version": "1.0.0",
   "apiVersion": "1",
   "kind": "feature",
   "author": "BitAria Official",
@@ -12,5 +12,5 @@
     "效率"
   ],
   "repo": "https://github.com/TnoxouL/bitaria-official-plugins",
-  "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/v0.6.2/bitaria-feature-official.playback-enhancer-0.6.2.zip"
+  "downloadUrl": "https://github.com/TnoxouL/bitaria-official-plugins/releases/download/official.playback-enhancer-v1.0.0/bitaria-feature-official.playback-enhancer-1.0.0.zip"
 }

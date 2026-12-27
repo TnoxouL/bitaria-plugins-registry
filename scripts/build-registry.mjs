@@ -8,6 +8,90 @@ const CHECK_ONLY = process.argv.includes("--check");
 
 const ID_RE = /^[a-z0-9][a-z0-9._-]{2,63}$/;
 const UNSAFE_CSS_RE = /@import|javascript:|expression\(|url\(\s*['"]?https?:/i;
+const OFFICIAL_REPO = "https://github.com/TnoxouL/bitaria-official-plugins";
+const OFFICIAL_URL_PREFIXES = [
+  "https://github.com/TnoxouL/bitaria-official-plugins/",
+  "https://raw.githubusercontent.com/TnoxouL/bitaria-official-plugins/",
+];
+const RESERVED_PREFIXES = ["bitaria.", "core.", "builtin.", "system."];
+const IMPERSONATE_AUTHOR_RE = /bitaria|official|官方/i;
+const IMPERSONATE_NAME_RE = /official|官方/i;
+
+function isOfficialAssetUrl(url) {
+  return typeof url === "string" && OFFICIAL_URL_PREFIXES.some((prefix) => url.startsWith(prefix));
+}
+
+function collectDownloadUrls(manifest) {
+  const urls = [];
+  if (typeof manifest.downloadUrl === "string" && manifest.downloadUrl.trim() !== "") {
+    urls.push(manifest.downloadUrl.trim());
+  }
+  if (manifest.downloads && typeof manifest.downloads === "object") {
+    for (const val of Object.values(manifest.downloads)) {
+      if (typeof val === "string" && val.trim() !== "") {
+        urls.push(val.trim());
+      }
+    }
+  }
+  return urls;
+}
+
+function validateNamespaceAndOwnership(manifest) {
+  const id = manifest.id;
+  const isOfficial = id.startsWith("official.");
+  const downloadUrls = collectDownloadUrls(manifest);
+
+  for (const url of downloadUrls) {
+    if (!url.startsWith("https://")) {
+      fail(`${id}: download URL must use https:// (${url})`);
+    }
+  }
+  if (typeof manifest.cover === "string" && manifest.cover.trim() !== "") {
+    if (!manifest.cover.trim().startsWith("https://")) {
+      fail(`${id}: cover URL must use https://`);
+    }
+  }
+
+  if (isOfficial) {
+    if (manifest.repo !== OFFICIAL_REPO) {
+      fail(`${id}: official plugin repo must be ${OFFICIAL_REPO}`);
+    }
+    if (manifest.author !== "BitAria Official") {
+      fail(`${id}: official plugin author must be "BitAria Official"`);
+    }
+    for (const url of downloadUrls) {
+      if (!isOfficialAssetUrl(url)) {
+        fail(`${id}: official plugin download URL must point to official repository (${url})`);
+      }
+    }
+    if (typeof manifest.cover === "string" && manifest.cover.trim() !== "") {
+      if (!isOfficialAssetUrl(manifest.cover.trim())) {
+        fail(`${id}: official plugin cover must point to official repository`);
+      }
+    }
+    return;
+  }
+
+  for (const prefix of RESERVED_PREFIXES) {
+    if (id.startsWith(prefix)) {
+      fail(`${id}: reserved prefix "${prefix}" is not allowed for community plugins`);
+    }
+  }
+  if (IMPERSONATE_AUTHOR_RE.test(manifest.author)) {
+    fail(`${id}: community plugin author "${manifest.author}" must not impersonate BitAria Official`);
+  }
+  if (IMPERSONATE_NAME_RE.test(manifest.name)) {
+    fail(`${id}: community plugin name "${manifest.name}" must not claim official status`);
+  }
+  if (manifest.repo === OFFICIAL_REPO) {
+    fail(`${id}: community plugin must not use official repository URL`);
+  }
+  for (const url of downloadUrls) {
+    if (isOfficialAssetUrl(url)) {
+      fail(`${id}: community plugin must not reference official download URLs`);
+    }
+  }
+}
 
 function fail(msg) {
   console.error(`ERROR: ${msg}`);
@@ -69,6 +153,7 @@ for (const dir of dirs) {
   if (typeof manifest.customCss === "string" && UNSAFE_CSS_RE.test(manifest.customCss)) {
     fail(`${manifest.id}: customCss contains forbidden external import or script expression`);
   }
+  validateNamespaceAndOwnership(manifest);
   plugins.push(manifest);
 }
 

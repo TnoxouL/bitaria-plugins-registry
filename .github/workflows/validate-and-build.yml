@@ -14,6 +14,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Guard official namespace and CI files on PRs
+        if: github.event_name == 'pull_request'
+        env:
+          AUTHOR_ASSOC: ${{ github.event.pull_request.author_association }}
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          CHANGED="$(git diff --name-only "origin/${BASE_REF}...HEAD")"
+          if echo "${CHANGED}" | grep -Eq '^(plugins/official\.|scripts/build-registry\.mjs|\.github/workflows/)'; then
+            case "${AUTHOR_ASSOC}" in
+              OWNER|MEMBER|COLLABORATOR)
+                echo "Authorized maintainer (${AUTHOR_ASSOC}) modifying protected official paths."
+                ;;
+              *)
+                echo "ERROR: External PR (${AUTHOR_ASSOC}) cannot modify plugins/official.* or registry guard scripts."
+                exit 1
+                ;;
+            esac
+          fi
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
